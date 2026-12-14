@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reporte de facturas en PDF</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <h1>Facturación</h1>
+    <span>Reporte de factura en PDF con JavaScript</span>
+  </header>
+
+  <main class="contenido">
+    <h2>Facturas registradas</h2>
+    <table class="tabla">
+      <thead>
+        <tr><th>Número</th><th>Fecha</th><th>Cliente</th><th>Acciones</th></tr>
+      </thead>
+      <tbody id="cuerpo-facturas"></tbody>
+    </table>
+    <p id="mensaje" class="mensaje"></p>
+    <iframe id="vista-previa" title="Vista previa del PDF" hidden></iframe>
+  </main>
+
+  <script src="/vendor/jspdf/jspdf.umd.min.js"></script>
+  <script src="/vendor/autotable/jspdf.plugin.autotable.min.js"></script>
+  <script src="js/logo.js"></script>
+  <script src="js/factura-pdf.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

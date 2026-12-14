@@ -1,0 +1,19 @@
+{
+  "name": "factura-pdf-javascript",
+  "version": "1.0.0",
+  "description": "Reporte de factura en PDF con JavaScript (jsPDF) y datos desde SQLite",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "pdf": "node src/generar-factura.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9"
+  }
+}
